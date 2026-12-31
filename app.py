@@ -12,7 +12,7 @@ import streamlit as st
 from autocomplete_utils import Autocompleteur, ajouter_mot, nettoyer
 from sentiment_utils import clean_text
 
-MODELS = Path(__file__).parent / "models"
+MODELS = Path(__file__).parent
 NOMS = {"SimpleRNN": "SimpleRNN", "BiSimpleRNN": "SimpleRNN bidirectionnel", "LSTM": "LSTM",
         "BiLSTM": "LSTM bidirectionnel", "GRU": "GRU", "BiGRU": "GRU bidirectionnel"}
 EXEMPLES = {"fr": ["le président de la", "il est important de", "les élèves de l'"],
