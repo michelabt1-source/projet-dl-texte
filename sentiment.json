@@ -1,0 +1,77 @@
+{
+ "best_model": "BiLSTM",
+ "results": [
+  {
+   "model": "BiLSTM",
+   "val_accuracy": 0.7652,
+   "accuracy": 0.7711,
+   "f1": 0.7635,
+   "embedding_dim": 32.0,
+   "units": 96.0,
+   "dropout": 0.5,
+   "dense_units": 48.0,
+   "learning_rate": 0.01,
+   "epochs": 3.0
+  },
+  {
+   "model": "GRU",
+   "val_accuracy": 0.7636,
+   "accuracy": 0.7664,
+   "f1": 0.7631,
+   "embedding_dim": 128.0,
+   "units": 64.0,
+   "dropout": 0.5,
+   "dense_units": 48.0,
+   "learning_rate": 0.01,
+   "epochs": 3.0
+  },
+  {
+   "model": "LSTM",
+   "val_accuracy": 0.7624,
+   "accuracy": 0.7699,
+   "f1": 0.7617,
+   "embedding_dim": 64.0,
+   "units": 64.0,
+   "dropout": 0.2,
+   "dense_units": 48.0,
+   "learning_rate": 0.01,
+   "epochs": 3.0
+  },
+  {
+   "model": "BiGRU",
+   "val_accuracy": 0.7621,
+   "accuracy": 0.7638,
+   "f1": 0.7585,
+   "embedding_dim": 128.0,
+   "units": 96.0,
+   "dropout": 0.3,
+   "dense_units": 48.0,
+   "learning_rate": 0.001,
+   "epochs": 3.0
+  },
+  {
+   "model": "BiSimpleRNN",
+   "val_accuracy": 0.7551,
+   "accuracy": 0.7546,
+   "f1": 0.7576,
+   "embedding_dim": 128.0,
+   "units": 128.0,
+   "dropout": 0.2,
+   "dense_units": 32.0,
+   "learning_rate": 0.001,
+   "epochs": 3.0
+  },
+  {
+   "model": "SimpleRNN",
+   "val_accuracy": 0.7518,
+   "accuracy": 0.7587,
+   "f1": 0.7545,
+   "embedding_dim": 64.0,
+   "units": 96.0,
+   "dropout": 0.3,
+   "dense_units": 64.0,
+   "learning_rate": 0.001,
+   "epochs": 3.0
+  }
+ ]
+}
